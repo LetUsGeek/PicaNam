@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="assets/logo.png" alt="PicaNam Logo" width="96" height="96">
+  <img src="https://picanam.com/img/logo.png" alt="PicaNam Logo" width="96" height="96">
   <h1>PicaNam</h1>
   <p><strong>Ultra-fast, native photo & video viewer and organizer for Windows — with non-destructive EXIF/XMP editing and 100% offline AI face clustering.</strong></p>
 
   <p>
     <a href="https://picanam.com"><strong>Official Website</strong></a> •
-    <a href="https://github.com/YOUR_USERNAME/PicaNam/releases"><strong>Download Latest Release</strong></a> •
-    <a href="https://github.com/YOUR_USERNAME/PicaNam/issues"><strong>Report a Bug / Request Feature</strong></a>
+    <a href="https://picanam.com/download/"><strong>Download Latest Release</strong></a> •
+    <a href="https://github.com/LetUsGeek/PicaNam/issues"><strong>Report a Bug / Request Feature</strong></a>
   </p>
 
   <p>
