@@ -59,7 +59,7 @@ Available out of the box in **7 languages**: English, Français, Español, Deuts
 
 ## Why PicaNam?
 
-| Feature | PicaNam | Legacy Viewers *(IrfanView / FastStone)* | Modern Cloud / Electron Apps |
+| Feature | PicaNam | Legacy Viewers | Modern Cloud / Electron Apps |
 | :--- | :---: | :---: | :---: |
 | **Instant startup & low RAM** | ✅ Native | ✅ Native | ❌ Heavy |
 | **Multi-threaded large folder browsing** | ✅ Yes | ⚠️ Limited | ⚠️ Variable |
