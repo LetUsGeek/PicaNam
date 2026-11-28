@@ -5,7 +5,7 @@
 
   <p>
     <a href="https://picanam.com"><strong>Official Website</strong></a> •
-    <a href="https://picanam.com/download/"><strong>Download Latest Release</strong></a> •
+    <a href="https://picanam.com/en/download.html"><strong>Download Latest Release</strong></a> •
     <a href="https://github.com/LetUsGeek/PicaNam/issues"><strong>Report a Bug / Request Feature</strong></a>
   </p>
 
@@ -30,7 +30,7 @@
 ## Screenshots
 
 <div align="center">
-  <img src="assets/screenshot-main.png" alt="PicaNam Main Interface" width="800">
+  <img src="https://picanam.com/en/documentation/img/main.jpg" alt="PicaNam Main Interface" width="800">
   <p><em>Fast multi-threaded thumbnail browsing, instant preview, and integrated EXIF/XMP metadata inspector.</em></p>
 </div>
 
@@ -71,7 +71,7 @@ Available out of the box in **7 languages**: English, Français, Español, Deuts
 
 ## Installation
 
-1. Download the latest installer or portable archive from the [**Releases page**](https://github.com/YOUR_USERNAME/PicaNam/releases) or directly from [**picanam.com**](https://picanam.com).
+1. Download the latest installer or portable archive from the [**Releases page**](https://picanam.com/en/download.html) or directly from [**picanam.com**](https://picanam.com).
 2. Run the setup on **Windows 10** or **Windows 11** (64-bit).
 3. Point PicaNam to any local or network folder—no initial library import or mandatory database lock-in required.
 
@@ -80,5 +80,5 @@ Available out of the box in **7 languages**: English, Français, Español, Deuts
 ## Feedback & Support
 
 Found a bug, have a format compatibility request, or want to suggest a feature?
-- Open an issue in the [**Issues tab**](https://github.com/YOUR_USERNAME/PicaNam/issues).
+- Open an issue in the [**Issues tab**](https://github.com/LetUsGeek/PicaNam/issues).
 - Check documentation and updates at **[https://picanam.com](https://picanam.com)**.
