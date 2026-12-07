@@ -35,15 +35,15 @@
 </div>
 <div align="center">
   <img src="https://picanam.com/en/documentation/img/cleanup.png" alt="PicaNam Clean-Up options" width="800">
-  <p><em>Fast multi-threaded thumbnail browsing, instant preview, and integrated EXIF/XMP metadata inspector.</em></p>
+  <p><em>Clean-up your photo and videos folders</em></p>
 </div>
 <div align="center">
-  <img src="https://picanam.com/en/documentation/img/cleanup.png" alt="PicaNam faces detection" width="800">
-  <p><em>Fast multi-threaded thumbnail browsing, instant preview, and integrated EXIF/XMP metadata inspector.</em></p>
+  <img src="https://picanam.com/en/documentation/img/people.png" alt="PicaNam faces detection" width="800">
+  <p><em>Detect and tag people to quickly find their photos</em></p>
 </div>
 <div align="center">
   <img src="https://picanam.com/en/documentation/img/editor.jpg" alt="PicaNam photo editor" width="800">
-  <p><em>Fast multi-threaded thumbnail browsing, instant preview, and integrated EXIF/XMP metadata inspector.</em></p>
+  <p><em>Integrated photo editor with offline AI tools</em></p>
 </div>
 
 ---
